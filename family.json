@@ -29,8 +29,44 @@
     },
     {
       "id": "person-3",
-      "generation": 1,
+      "generation": 0,
       "order": 2,
+      "name": "Ulisses Jose Ventura Baptista Ferreira",
+      "branch": "Baptista",
+      "birthDate": "",
+      "place": "",
+      "baptismDate": "",
+      "baptismPlace": "",
+      "deathDate": "",
+      "deathPlace": "",
+      "lifeStatus": "deceased"
+    },
+    {
+      "id": "person-4",
+      "generation": 0,
+      "order": 3,
+      "name": "Maria Teresa Prestes Pestana",
+      "branch": "Pestana",
+      "birthDate": "",
+      "place": "",
+      "baptismDate": "",
+      "baptismPlace": "",
+      "deathDate": "",
+      "deathPlace": "",
+      "lifeStatus": "deceased"
+    },
+    {
+      "id": "person-5",
+      "generation": 1,
+      "order": 4,
+      "name": "Private individual",
+      "branch": "Private",
+      "anonymous": true
+    },
+    {
+      "id": "person-6",
+      "generation": 1,
+      "order": 5,
       "name": "Private individual",
       "branch": "Private",
       "anonymous": true
@@ -43,7 +79,7 @@
         "person-1"
       ],
       "children": [
-        "person-3"
+        "person-5"
       ],
       "type": "family"
     },
@@ -53,7 +89,27 @@
         "person-2"
       ],
       "children": [
+        "person-5"
+      ],
+      "type": "family"
+    },
+    {
+      "id": "family-3",
+      "partners": [
         "person-3"
+      ],
+      "children": [
+        "person-6"
+      ],
+      "type": "family"
+    },
+    {
+      "id": "family-4",
+      "partners": [
+        "person-4"
+      ],
+      "children": [
+        "person-6"
       ],
       "type": "family"
     }
