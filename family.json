@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 3,
+  "title": "Pestana Family Atlas",
+  "edition": "public",
+  "demo": false,
+  "anchorId": "person-2",
+  "people": [
+    {
+      "id": "person-1",
+      "generation": 0,
+      "order": 0,
+      "name": "Private individual",
+      "branch": "Private",
+      "anonymous": true
+    },
+    {
+      "id": "person-2",
+      "generation": 0,
+      "order": 1,
+      "name": "Joao dos Santos Rebelo",
+      "branch": "Rebelo",
+      "birthDate": "",
+      "place": "",
+      "baptismDate": "",
+      "baptismPlace": "",
+      "deathDate": "",
+      "deathPlace": "",
+      "lifeStatus": "deceased"
+    },
+    {
+      "id": "person-3",
+      "generation": 1,
+      "order": 2,
+      "name": "Private individual",
+      "branch": "Private",
+      "anonymous": true
+    }
+  ],
+  "families": [
+    {
+      "id": "family-1",
+      "partners": [
+        "person-1"
+      ],
+      "children": [
+        "person-3"
+      ],
+      "type": "family"
+    },
+    {
+      "id": "family-2",
+      "partners": [
+        "person-2"
+      ],
+      "children": [
+        "person-3"
+      ],
+      "type": "family"
+    }
+  ],
+  "marriages": [],
+  "records": []
+}
